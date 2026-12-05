@@ -1,206 +1,98 @@
-/* Color & Size Variables — adjust these to customize */
-:root {
-  --heading-color: #7b1e26;      /* Deep burgundy for headings */
-  --link-color: #0b666a;         /* Dark teal for links */
-  --link-active-color: #074346;  /* Darker teal for active/hover links */
-  --text-color: #222222;
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name - Academic Homepage</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
 
-  --body-size: 18px;             /* Uniform size for all body text */
-  --heading-size: 23px;          /* Uniform size for all headings */
-  --name-size: 36px;             /* Big size for your name on top */
-}
+  <header class="site-header">
+    <h1>Your Name</h1>
+  </header>
 
-/* Base Reset & Typography */
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
+  <div class="layout">
+    <!-- Left Sidebar Navigation -->
+    <aside class="sidebar">
+      <nav>
+        <ul class="nav-list">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#students">Students</a></li>
+          <li><a href="#teaching">Teaching</a></li>
+          <li><a href="#past-life">Past Life</a></li>
+        </ul>
 
-body {
-  font-family: Georgia, "Times New Roman", Times, serif;
-  font-size: var(--body-size);
-  line-height: 1.65;
-  color: var(--text-color);
-  background-color: #ffffff;
-}
+        <div class="nav-category">Activities</div>
+        <ul class="nav-list">
+          <li><a href="#talk-series">Data Science Talk Series</a></li>
+          <li><a href="#ai-school">AI@School</a></li>
+        </ul>
 
-a {
-  color: var(--link-color);
-  text-decoration: none;
-}
+        <div class="nav-category">Resources</div>
+        <ul class="nav-list">
+          <li><a href="#workshop">Data Analytics Workshop</a></li>
+          <li><a href="#tutorial">Hands-on-Data Tutorial</a></li>
+          <li><a href="#datasets">Datasets</a></li>
+        </ul>
+      </nav>
+    </aside>
 
-a:hover {
-  color: var(--link-active-color);
-  text-decoration: underline;
-}
+    <!-- Main Content Area -->
+    <main class="content">
+      <!-- Profile Section -->
+      <section class="profile-section" id="home">
+        <div class="profile-photo">
+          <!-- Replace with your actual image path -->
+          <img src="profile.jpg" alt="Your Name">
+        </div>
+        <div class="profile-info">
+          <ul class="square-list">
+            <li>Associate Professor, Data Science, <a href="#">Your University</a>.</li>
+            <li>Founding member of <a href="#">Machine Learning Group</a>.</li>
+            <li>Founding member of <a href="#">School of Data Science and Artificial Intelligence</a>.</li>
+          </ul>
+          <p class="email-line">
+            Email: username <span class="email-token">at</span> university <span class="email-token">dot</span> edu
+          </p>
+        </div>
+      </section>
 
-mark {
-  background-color: #fff6c2;
-  color: inherit;
-  padding: 0 2px;
-}
+      <!-- Research Section -->
+      <section class="content-section">
+        <h2>Research</h2>
+        <ul class="square-list">
+          <li>My focus is on developing simple and novel mathematical models to address interesting and challenging practical problems.</li>
+          <li>Current research interests include Meta learning, Computer vision, Deep learning, Bayesian models, and Privacy-aware learning.</li>
+        </ul>
 
-/* Top Header */
-.site-header {
-  padding: 16px 24px;
-  border-bottom: 1px solid #c0c0c0;
-  background-color: #ffffff;
-}
+        <h3>Patents</h3>
+        <p>
+          An AI-based System to Automate Inspection for Crack Detection on Metal Objects. Patent Journal No. 06/2025 published on February 07, 2025. Patent Application No.: 202441057186. Inventors: <mark>Your Name</mark>, Co-Inventor A, Co-Inventor B. <a href="#">Filed by Your University and Partner Organization.</a>
+        </p>
 
-.site-header h1 {
-  font-size: var(--name-size);
-  font-weight: bold;
-  color: var(--heading-color);
-}
+        <h3>Grants</h3>
+        <ul class="square-list">
+          <li>Unrestricted Research Grant, Industry Partner, 2026.</li>
+          <li>Extended Grant for Automated Inspection through Artificial Intelligence, 2025.</li>
+          <li>Exploratory Research Grant (ERG) on Meta-learning and Computer Vision, 2024.</li>
+          <li>Technology Development Grant, 2024.</li>
+          <li>Start-up Research Grant (SRG) for Bayesian Deep Models, 2020.</li>
+        </ul>
+      </section>
 
-/* Main Two-Column Layout */
-.layout {
-  display: flex;
-  min-height: calc(100vh - 80px);
-}
+      <!-- Other Activities Section -->
+      <section class="content-section">
+        <h2>Other Activities</h2>
+        <ul class="square-list">
+          <li><a href="#">Data Science Talk Series</a>, an <mark>online freely open to all</mark> monthly event where eminent researchers across the country talk to students and researchers.</li>
+          <li>Co-Organized Workshop on Deep Gen-AI for Molecule Exploration (<a href="#">DGAIME</a>) 2024.</li>
+          <li>Active in spreading awareness among younger minds on data science through outreach programs.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
 
-/* Left Sidebar */
-.sidebar {
-  width: 260px;
-  flex-shrink: 0;
-  background-color: #f6f6f6;
-  border-right: 1px solid #dddddd;
-  padding: 20px 18px;
-}
-
-.nav-list {
-  list-style: none;
-  margin-bottom: 20px;
-}
-
-.nav-list li {
-  margin-bottom: 8px;
-  padding-left: 6px;
-}
-
-.nav-list a {
-  color: var(--link-color);
-  font-size: var(--body-size);
-}
-
-.nav-list a.active {
-  font-weight: bold;
-  color: var(--link-active-color);
-}
-
-.nav-category {
-  font-weight: bold;
-  font-size: var(--heading-size);
-  color: var(--heading-color);
-  border-bottom: 1px solid #aaaaaa;
-  padding-bottom: 4px;
-  margin: 18px 0 10px 0;
-}
-
-/* Main Content Area */
-.content {
-  flex: 1;
-  padding: 24px 36px 48px 32px;
-  max-width: 1120px;
-}
-
-/* Profile Box (Photo + Mint Info Box) */
-.profile-section {
-  display: flex;
-  align-items: stretch;
-  margin-bottom: 32px;
-}
-
-.profile-photo {
-  width: 200px;
-  flex-shrink: 0;
-}
-
-.profile-photo img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  background-color: #e0e0e0;
-}
-
-.profile-info {
-  background-color: #f2faf2;
-  padding: 32px 36px;
-  flex: 1;
-  max-width: 700px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-
-.email-line {
-  margin-top: 20px;
-}
-
-.email-token {
-  color: var(--link-color);
-}
-
-/* Headings & Sections */
-.content-section {
-  margin-bottom: 32px;
-}
-
-.content-section h2,
-.content-section h3 {
-  font-size: var(--heading-size);
-  color: var(--heading-color);
-}
-
-.content-section h2 {
-  border-bottom: 1px solid #c0c0c0;
-  padding-bottom: 4px;
-  margin-bottom: 14px;
-}
-
-.content-section h3 {
-  margin: 20px 0 10px 0;
-}
-
-.content-section p {
-  margin-bottom: 14px;
-}
-
-/* Square Bulleted Lists */
-.square-list {
-  list-style-type: square;
-  padding-left: 24px;
-}
-
-.square-list li {
-  margin-bottom: 8px;
-}
-
-/* Responsive Design for Mobile */
-@media (max-width: 768px) {
-  .layout {
-    flex-direction: column;
-  }
-
-  .sidebar {
-    width: 100%;
-    border-right: none;
-    border-bottom: 1px solid #dddddd;
-  }
-
-  .profile-section {
-    flex-direction: column;
-  }
-
-  .profile-photo {
-    width: 180px;
-    height: 210px;
-    margin-bottom: 14px;
-  }
-
-  .profile-info {
-    padding: 22px;
-  }
-}
+</body>
+</html>
