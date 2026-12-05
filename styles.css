@@ -333,7 +333,13 @@ h3::after {
 
 /* Publications List */
 .pub-list {
-  list-style: none;
+  list-style-type: decimal;
+  padding-left: 26px;
+}
+
+.pub-list li::marker {
+  font-weight: 600;
+  color: var(--heading-color);
 }
 
 .pub-list li {
