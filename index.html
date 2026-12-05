@@ -3,137 +3,108 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Your Name — Academic Profile</title>
+  <title>Your Name — Academic Homepage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <div class="page-wrapper">
-    <!-- Top Centered Header & Navigation -->
-    <header class="site-header">
-      <div class="header-inner">
+  <!-- Top Navigation Bar -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <div class="nav-links">
+        <a href="#home" class="active">Home</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#students">Students</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#activities">Activities</a>
+        <a href="#resources">Resources</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Formal Academic Hero Banner -->
+  <header class="hero-banner" id="home">
+    <div class="container hero-inner">
+      <div class="hero-text">
         <h1 class="site-name">Your Name</h1>
-        <p class="site-subtitle">Associate Professor, Data Science &middot; Your University</p>
-
-        <nav class="top-nav">
-          <a href="#home" class="active">Home</a>
-          <a href="#research">Research</a>
-          <a href="#publications">Publications</a>
-          <a href="#students">Students</a>
-          <a href="#teaching">Teaching</a>
-          <a href="#activities">Activities</a>
-          <a href="#resources">Resources</a>
-        </nav>
+        <p class="hero-role">Associate Professor, Data Science</p>
+        <p class="hero-affiliation">
+          <a href="#">Your University</a> &bull;
+          <a href="#">Machine Learning Group</a> &bull;
+          <a href="#">School of Data Science &amp; AI</a>
+        </p>
+        <p class="hero-email">
+          Email: username <span class="email-sep">at</span> university <span class="email-sep">dot</span> edu
+        </p>
       </div>
-    </header>
-
-    <!-- Main Centered Content -->
-    <main class="main-content">
-
-      <!-- Bio / Profile Section (Photo on Right) -->
-      <section class="bio-section" id="home">
-        <div class="bio-text">
-          <p>
-            I am an Associate Professor in Data Science at <a href="#">Your University</a>. 
-            I am a founding member of the <a href="#">Machine Learning Group</a> and the 
-            <a href="#">School of Data Science and Artificial Intelligence</a>.
-          </p>
-          <p>
-            My research focuses on developing simple and novel mathematical models to address 
-            interesting and challenging practical problems. Current research interests include 
-            Meta learning, Computer vision, Deep learning, Bayesian models, and Privacy-aware learning.
-          </p>
-          <p class="contact-line">
-            <strong>Email:</strong> username <span class="email-token">at</span> university <span class="email-token">dot</span> edu
-          </p>
-        </div>
-
-        <div class="bio-photo">
-          <!-- Replace with your actual image path -->
-          <img src="profile.jpg" alt="Your Name">
-        </div>
-      </section>
-
-      <!-- Patents Section -->
-      <section class="content-section" id="research">
-        <h2>Patents</h2>
-        <div class="patent-card">
-          <p>
-            An AI-based System to Automate Inspection for Crack Detection on Metal Objects. 
-            Patent Journal No. 06/2025, published February 07, 2025. Patent Application No.: 202441057186. 
-            Inventors: <strong>Your Name</strong>, Co-Inventor A, Co-Inventor B. 
-            <a href="#">Filed by Your University and Partner Organization.</a>
-          </p>
-        </div>
-      </section>
-
-      <!-- Grants Section (Year-Aligned Layout) -->
-      <section class="content-section">
-        <h2>Grants</h2>
-        <ul class="grant-list">
-          <li>
-            <span class="grant-year">2026</span>
-            <span class="grant-detail">Unrestricted Research Grant, Industry Partner.</span>
-          </li>
-          <li>
-            <span class="grant-year">2025</span>
-            <span class="grant-detail">Extended Grant for Automated Inspection through Artificial Intelligence.</span>
-          </li>
-          <li>
-            <span class="grant-year">2024</span>
-            <span class="grant-detail">Exploratory Research Grant (ERG) on Meta-learning and Computer Vision.</span>
-          </li>
-          <li>
-            <span class="grant-year">2024</span>
-            <span class="grant-detail">Technology Development Grant.</span>
-          </li>
-          <li>
-            <span class="grant-year">2020</span>
-            <span class="grant-detail">Start-up Research Grant (SRG) for Bayesian Deep Models.</span>
-          </li>
-        </ul>
-      </section>
-
-      <!-- Other Activities Section -->
-      <section class="content-section" id="activities">
-        <h2>Other Activities</h2>
-        <ul class="formal-list">
-          <li>
-            <a href="#">Data Science Talk Series</a> — an online, freely open monthly event where eminent researchers across the country talk to students and researchers.
-          </li>
-          <li>
-            Co-Organized Workshop on Deep Gen-AI for Molecule Exploration (<a href="#">DGAIME</a>), 2024.
-          </li>
-          <li>
-            Active in spreading awareness among younger minds on data science through outreach programs.
-          </li>
-        </ul>
-      </section>
-
-    </main>
-
-    <!-- Structured Footer for Activities & Resources -->
-    <footer class="site-footer" id="resources">
-      <div class="footer-grid">
-        <div class="footer-col">
-          <h3>Activities</h3>
-          <ul>
-            <li><a href="#">Data Science Talk Series</a></li>
-            <li><a href="#">AI@School</a></li>
-            <li><a href="#">Past Life</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h3>Resources</h3>
-          <ul>
-            <li><a href="#">Data Analytics Workshop</a></li>
-            <li><a href="#">Hands-on-Data Tutorial</a></li>
-            <li><a href="#">Datasets</a></li>
-          </ul>
-        </div>
+      <div class="hero-photo">
+        <!-- Replace with your actual image path -->
+        <img src="profile.jpg" alt="Your Name">
       </div>
-    </footer>
-  </div>
+    </div>
+  </header>
 
-</body>
-</html>
+  <!-- Main Content with Generous Side Margins -->
+  <main class="container main-content">
+
+    <!-- Research Overview Card -->
+    <section class="section-card" id="research">
+      <h2>Research</h2>
+      <p>
+        My focus is on developing simple and novel mathematical models to address interesting and challenging practical problems.
+      </p>
+      <div class="interest-tags">
+        <span>Meta Learning</span>
+        <span>Computer Vision</span>
+        <span>Deep Learning</span>
+        <span>Bayesian Models</span>
+        <span>Privacy-Aware Learning</span>
+      </div>
+    </section>
+
+    <!-- Patents Section -->
+    <section class="section-card">
+      <h2>Patents</h2>
+      <div class="patent-box">
+        <p>
+          <strong>An AI-based System to Automate Inspection for Crack Detection on Metal Objects.</strong>
+          Patent Journal No. 06/2025, published February 07, 2025. Patent Application No.: 202441057186.
+          Inventors: <strong>Your Name</strong>, Co-Inventor A, Co-Inventor B.
+          <a href="#">Filed by Your University and Partner Organization.</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Grants Timeline Section -->
+    <section class="section-card">
+      <h2>Grants</h2>
+      <ul class="grant-list">
+        <li>
+          <span class="grant-year">2026</span>
+          <span class="grant-detail">Unrestricted Research Grant, Industry Partner.</span>
+        </li>
+        <li>
+          <span class="grant-year">2025</span>
+          <span class="grant-detail">Extended Grant for Automated Inspection through Artificial Intelligence.</span>
+        </li>
+        <li>
+          <span class="grant-year">2024</span>
+          <span class="grant-detail">Exploratory Research Grant (ERG) on Meta-learning and Computer Vision.</span>
+        </li>
+        <li>
+          <span class="grant-year">2024</span>
+          <span class="grant-detail">Technology Development Grant.</span>
+        </li>
+        <li>
+          <span class="grant-year">2020</span>
+          <span class="grant-detail">Start-up Research Grant (SRG) for Bayesian Deep Models.</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Other Activities Section -->
+    <section class="section
