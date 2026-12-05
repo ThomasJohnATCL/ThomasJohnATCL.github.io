@@ -1,3 +1,11 @@
+/* Color & Size Variables — change these to customize your palette */
+:root {
+  --heading-color: #7b1e26;      /* Deep burgundy for headings */
+  --link-color: #0b666a;         /* Dark teal for links */
+  --link-active-color: #074346;  /* Darker teal for active/hover links */
+  --text-color: #222222;
+}
+
 /* Base Reset & Typography */
 * {
   box-sizing: border-box;
@@ -7,18 +15,19 @@
 
 body {
   font-family: Georgia, "Times New Roman", Times, serif;
-  font-size: 14px;
-  line-height: 1.55;
-  color: #222222;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text-color);
   background-color: #ffffff;
 }
 
 a {
-  color: #224b8d;
+  color: var(--link-color);
   text-decoration: none;
 }
 
 a:hover {
+  color: var(--link-active-color);
   text-decoration: underline;
 }
 
@@ -30,77 +39,77 @@ mark {
 
 /* Top Header */
 .site-header {
-  padding: 12px 18px;
+  padding: 14px 20px;
   border-bottom: 1px solid #c0c0c0;
   background-color: #ffffff;
 }
 
 .site-header h1 {
-  font-size: 24px;
+  font-size: 28px;
   font-weight: bold;
-  color: #527bbd;
+  color: var(--heading-color);
 }
 
 /* Main Two-Column Layout */
 .layout {
   display: flex;
-  min-height: calc(100vh - 55px);
+  min-height: calc(100vh - 64px);
 }
 
 /* Left Sidebar */
 .sidebar {
-  width: 210px;
+  width: 230px;
   flex-shrink: 0;
   background-color: #f6f6f6;
   border-right: 1px solid #dddddd;
-  padding: 16px 14px;
+  padding: 18px 16px;
 }
 
 .nav-list {
   list-style: none;
-  margin-bottom: 16px;
+  margin-bottom: 18px;
 }
 
 .nav-list li {
-  margin-bottom: 4px;
+  margin-bottom: 6px;
   padding-left: 6px;
 }
 
 .nav-list a {
-  color: #527bbd;
-  font-size: 13.5px;
+  color: var(--link-color);
+  font-size: 15.5px;
 }
 
 .nav-list a.active {
   font-weight: bold;
-  color: #224b8d;
+  color: var(--link-active-color);
 }
 
 .nav-category {
   font-weight: bold;
-  font-size: 13.5px;
-  color: #111111;
+  font-size: 15.5px;
+  color: var(--heading-color);
   border-bottom: 1px solid #aaaaaa;
-  padding-bottom: 2px;
-  margin: 14px 0 6px 0;
+  padding-bottom: 3px;
+  margin: 16px 0 8px 0;
 }
 
 /* Main Content Area */
 .content {
   flex: 1;
-  padding: 18px 28px 40px 24px;
-  max-width: 1050px;
+  padding: 22px 32px 44px 28px;
+  max-width: 1080px;
 }
 
 /* Profile Box (Photo + Mint Info Box) */
 .profile-section {
   display: flex;
   align-items: stretch;
-  margin-bottom: 24px;
+  margin-bottom: 28px;
 }
 
 .profile-photo {
-  width: 170px;
+  width: 185px;
   flex-shrink: 0;
 }
 
@@ -114,53 +123,53 @@ mark {
 
 .profile-info {
   background-color: #f2faf2;
-  padding: 28px 32px;
+  padding: 30px 34px;
   flex: 1;
-  max-width: 600px;
+  max-width: 640px;
   display: flex;
   flex-direction: column;
   justify-content: center;
 }
 
 .email-line {
-  margin-top: 18px;
+  margin-top: 20px;
 }
 
 .email-token {
-  color: #224b8d;
+  color: var(--link-color);
 }
 
 /* Headings & Sections */
 .content-section {
-  margin-bottom: 24px;
+  margin-bottom: 28px;
 }
 
 .content-section h2 {
-  font-size: 17px;
-  color: #527bbd;
+  font-size: 21px;
+  color: var(--heading-color);
   border-bottom: 1px solid #c0c0c0;
-  padding-bottom: 3px;
-  margin-bottom: 10px;
+  padding-bottom: 4px;
+  margin-bottom: 12px;
 }
 
 .content-section h3 {
-  font-size: 14.5px;
-  color: #527bbd;
-  margin: 14px 0 6px 0;
+  font-size: 17.5px;
+  color: var(--heading-color);
+  margin: 16px 0 8px 0;
 }
 
 .content-section p {
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 
 /* Square Bulleted Lists */
 .square-list {
   list-style-type: square;
-  padding-left: 20px;
+  padding-left: 22px;
 }
 
 .square-list li {
-  margin-bottom: 5px;
+  margin-bottom: 6px;
 }
 
 /* Responsive Design for Mobile */
@@ -180,12 +189,12 @@ mark {
   }
 
   .profile-photo {
-    width: 160px;
-    height: 190px;
+    width: 170px;
+    height: 200px;
     margin-bottom: 12px;
   }
 
   .profile-info {
-    padding: 18px;
+    padding: 20px;
   }
 }
