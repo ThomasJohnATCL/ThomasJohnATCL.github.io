@@ -3,95 +3,136 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Your Name - Academic Homepage</title>
+  <title>Your Name — Academic Profile</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <header class="site-header">
-    <h1>Your Name</h1>
-  </header>
+  <div class="page-wrapper">
+    <!-- Top Centered Header & Navigation -->
+    <header class="site-header">
+      <div class="header-inner">
+        <h1 class="site-name">Your Name</h1>
+        <p class="site-subtitle">Associate Professor, Data Science &middot; Your University</p>
 
-  <div class="layout">
-    <!-- Left Sidebar Navigation -->
-    <aside class="sidebar">
-      <nav>
-        <ul class="nav-list">
-          <li><a href="#home" class="active">Home</a></li>
-          <li><a href="#publications">Publications</a></li>
-          <li><a href="#students">Students</a></li>
-          <li><a href="#teaching">Teaching</a></li>
-          <li><a href="#past-life">Past Life</a></li>
-        </ul>
+        <nav class="top-nav">
+          <a href="#home" class="active">Home</a>
+          <a href="#research">Research</a>
+          <a href="#publications">Publications</a>
+          <a href="#students">Students</a>
+          <a href="#teaching">Teaching</a>
+          <a href="#activities">Activities</a>
+          <a href="#resources">Resources</a>
+        </nav>
+      </div>
+    </header>
 
-        <div class="nav-category">Activities</div>
-        <ul class="nav-list">
-          <li><a href="#talk-series">Data Science Talk Series</a></li>
-          <li><a href="#ai-school">AI@School</a></li>
-        </ul>
+    <!-- Main Centered Content -->
+    <main class="main-content">
 
-        <div class="nav-category">Resources</div>
-        <ul class="nav-list">
-          <li><a href="#workshop">Data Analytics Workshop</a></li>
-          <li><a href="#tutorial">Hands-on-Data Tutorial</a></li>
-          <li><a href="#datasets">Datasets</a></li>
-        </ul>
-      </nav>
-    </aside>
+      <!-- Bio / Profile Section (Photo on Right) -->
+      <section class="bio-section" id="home">
+        <div class="bio-text">
+          <p>
+            I am an Associate Professor in Data Science at <a href="#">Your University</a>. 
+            I am a founding member of the <a href="#">Machine Learning Group</a> and the 
+            <a href="#">School of Data Science and Artificial Intelligence</a>.
+          </p>
+          <p>
+            My research focuses on developing simple and novel mathematical models to address 
+            interesting and challenging practical problems. Current research interests include 
+            Meta learning, Computer vision, Deep learning, Bayesian models, and Privacy-aware learning.
+          </p>
+          <p class="contact-line">
+            <strong>Email:</strong> username <span class="email-token">at</span> university <span class="email-token">dot</span> edu
+          </p>
+        </div>
 
-    <!-- Main Content Area -->
-    <main class="content">
-      <!-- Profile Section -->
-      <section class="profile-section" id="home">
-        <div class="profile-photo">
+        <div class="bio-photo">
           <!-- Replace with your actual image path -->
           <img src="profile.jpg" alt="Your Name">
         </div>
-        <div class="profile-info">
-          <ul class="square-list">
-            <li>Associate Professor, Data Science, <a href="#">Your University</a>.</li>
-            <li>Founding member of <a href="#">Machine Learning Group</a>.</li>
-            <li>Founding member of <a href="#">School of Data Science and Artificial Intelligence</a>.</li>
-          </ul>
-          <p class="email-line">
-            Email: username <span class="email-token">at</span> university <span class="email-token">dot</span> edu
+      </section>
+
+      <!-- Patents Section -->
+      <section class="content-section" id="research">
+        <h2>Patents</h2>
+        <div class="patent-card">
+          <p>
+            An AI-based System to Automate Inspection for Crack Detection on Metal Objects. 
+            Patent Journal No. 06/2025, published February 07, 2025. Patent Application No.: 202441057186. 
+            Inventors: <strong>Your Name</strong>, Co-Inventor A, Co-Inventor B. 
+            <a href="#">Filed by Your University and Partner Organization.</a>
           </p>
         </div>
       </section>
 
-      <!-- Research Section -->
+      <!-- Grants Section (Year-Aligned Layout) -->
       <section class="content-section">
-        <h2>Research</h2>
-        <ul class="square-list">
-          <li>My focus is on developing simple and novel mathematical models to address interesting and challenging practical problems.</li>
-          <li>Current research interests include Meta learning, Computer vision, Deep learning, Bayesian models, and Privacy-aware learning.</li>
-        </ul>
-
-        <h3>Patents</h3>
-        <p>
-          An AI-based System to Automate Inspection for Crack Detection on Metal Objects. Patent Journal No. 06/2025 published on February 07, 2025. Patent Application No.: 202441057186. Inventors: <mark>Your Name</mark>, Co-Inventor A, Co-Inventor B. <a href="#">Filed by Your University and Partner Organization.</a>
-        </p>
-
-        <h3>Grants</h3>
-        <ul class="square-list">
-          <li>Unrestricted Research Grant, Industry Partner, 2026.</li>
-          <li>Extended Grant for Automated Inspection through Artificial Intelligence, 2025.</li>
-          <li>Exploratory Research Grant (ERG) on Meta-learning and Computer Vision, 2024.</li>
-          <li>Technology Development Grant, 2024.</li>
-          <li>Start-up Research Grant (SRG) for Bayesian Deep Models, 2020.</li>
+        <h2>Grants</h2>
+        <ul class="grant-list">
+          <li>
+            <span class="grant-year">2026</span>
+            <span class="grant-detail">Unrestricted Research Grant, Industry Partner.</span>
+          </li>
+          <li>
+            <span class="grant-year">2025</span>
+            <span class="grant-detail">Extended Grant for Automated Inspection through Artificial Intelligence.</span>
+          </li>
+          <li>
+            <span class="grant-year">2024</span>
+            <span class="grant-detail">Exploratory Research Grant (ERG) on Meta-learning and Computer Vision.</span>
+          </li>
+          <li>
+            <span class="grant-year">2024</span>
+            <span class="grant-detail">Technology Development Grant.</span>
+          </li>
+          <li>
+            <span class="grant-year">2020</span>
+            <span class="grant-detail">Start-up Research Grant (SRG) for Bayesian Deep Models.</span>
+          </li>
         </ul>
       </section>
 
       <!-- Other Activities Section -->
-      <section class="content-section">
+      <section class="content-section" id="activities">
         <h2>Other Activities</h2>
-        <ul class="square-list">
-          <li><a href="#">Data Science Talk Series</a>, an <mark>online freely open to all</mark> monthly event where eminent researchers across the country talk to students and researchers.</li>
-          <li>Co-Organized Workshop on Deep Gen-AI for Molecule Exploration (<a href="#">DGAIME</a>) 2024.</li>
-          <li>Active in spreading awareness among younger minds on data science through outreach programs.</li>
+        <ul class="formal-list">
+          <li>
+            <a href="#">Data Science Talk Series</a> — an online, freely open monthly event where eminent researchers across the country talk to students and researchers.
+          </li>
+          <li>
+            Co-Organized Workshop on Deep Gen-AI for Molecule Exploration (<a href="#">DGAIME</a>), 2024.
+          </li>
+          <li>
+            Active in spreading awareness among younger minds on data science through outreach programs.
+          </li>
         </ul>
       </section>
+
     </main>
+
+    <!-- Structured Footer for Activities & Resources -->
+    <footer class="site-footer" id="resources">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>Activities</h3>
+          <ul>
+            <li><a href="#">Data Science Talk Series</a></li>
+            <li><a href="#">AI@School</a></li>
+            <li><a href="#">Past Life</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Resources</h3>
+          <ul>
+            <li><a href="#">Data Analytics Workshop</a></li>
+            <li><a href="#">Hands-on-Data Tutorial</a></li>
+            <li><a href="#">Datasets</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
   </div>
 
 </body>
