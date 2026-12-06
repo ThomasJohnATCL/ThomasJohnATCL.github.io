@@ -433,6 +433,30 @@ h3::after {
   display: none;
 }
 
+/* Academic Figure & Caption */
+.research-figure {
+  margin-top: 26px;
+  padding: 16px;
+  background-color: #fafbfc;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  text-align: center;
+}
+
+.research-figure img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto 14px auto;
+}
+
+.research-figure figcaption {
+  font-size: 16px;
+  line-height: 1.55;
+  color: #4a525d;
+  text-align: left;
+}
+
 /* Responsive Design (Keeps Side Margins on Mobile) */
 @media (max-width: 768px) {
   .container {
