@@ -362,15 +362,6 @@ h3::after {
   margin-bottom: 4px;
 }
 
-.pub-title a {
-  color: #1a56db;
-}
-
-.pub-title a:hover {
-  color: #103996;
-  border-bottom-color: #103996;
-}
-
 .pub-authors {
   color: var(--text-color);
   margin-bottom: 2px;
