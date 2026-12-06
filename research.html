@@ -40,14 +40,14 @@
       <h2>Explainability vs. Justifiability</h2>
       <p>
         Deep neural networks such as Vision Transformers (ViTs) excel at automated feature extraction, but standard cross-entropy optimization frequently causes 
-        them to rely on <strong>spurious contextual correlations</strong>—for instance, predicting <em>"aeroplane"</em> from the sky or <em>"cow"</em> from grass. 
-        While post-hoc explainability tools (such as Grad-CAM) can reveal these shortcuts, they remain passive diagnostic tools and cannot guarantee that a model's 
+        them to rely on <strong>spurious contextual correlations</strong>. 
+        While post-hoc explainability tools can reveal these shortcuts, they remain passive diagnostic tools and cannot guarantee that a model's 
         reasoning aligns with human judgment.
       </p>
       <p>
         My research introduces <strong>justifiability</strong>: actively incorporating human perspective into the feature-extraction mechanism of ViTs 
         so that predictions are grounded in semantically relevant features. While our initial framework achieves this using explicit human annotations on a 
-        subset of training images, the primary objective of our subsequent work is to <strong>progressively minimize—and ultimately eliminate—this reliance on manual 
+        subset of training images, the primary objective of our subsequent works is to <strong>progressively minimize—and ultimately eliminate—this reliance on manual 
         annotations</strong> while keeping the core ViT architecture unaltered and requiring no guidance at inference time.
       </p>
     </section>
