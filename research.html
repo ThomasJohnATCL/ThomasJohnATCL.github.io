@@ -65,8 +65,8 @@
           <h3>Guiding ViTs with Minimal Explicit Annotations (j-ViT)</h3>
         </div>
         <figure class="research-figure">
-        <img src="j-vit.svg">
-      </figure>
+          <img src="j-vit.svg">
+        </figure>
         <p>
           We establish <strong>justifiable-Vision Transformer (j-ViT)</strong> framework by augmenting standard cross-entropy with a lightweight justification loss 
           that encourages final-layer feature activations to align with human-annotated binary masks. Crucially, we demonstrated that coarse, "two-click" bounding-box masks 
@@ -82,11 +82,20 @@
       <div class="research-pillar">
         <div class="pillar-header">
           <span class="pillar-tag">Phase 2</span>
-          <h3>Scaling Supervision via Flow Matching</h3>
+          <h3>Supplementing Minimal Annotations via Flow Matching</h3>
         </div>
+        <figure class="research-figure">
+          <img src="fm_mask-gen.svg">
+        </figure>
         <p>
-          To overcome the cost of manual annotation while preserving human ground truth, we introduced a <strong>Flow Matching (FM)</strong> pipeline that learns to generate justification masks from a strictly limited annotation budget. Because natural images and binary masks form paired, non-Gaussian distributions, we coupled FM with a <strong>dual auto-encoder</strong> trained via an <strong>inference-in-the-loop</strong> strategy. The generated masks effectively supplement manual annotations, maintaining high justifiability even when human labels are scarce.
+          To overcome the bottleneck of manual annotations while preserving human ground truth, we introduce a <strong>Flow Matching (FM)</strong> pipeline that learns to generate 
+          masks from a strictly limited annotation budget. Because natural images and binary masks form paired, non-Gaussian distributions, we coupled FM with a <strong>dual auto-encoder</strong> 
+          trained via an <strong>inference-in-the-loop</strong> strategy. The generated masks effectively supplement manual annotations, maintaining high justifiability even when human labels are scarce.
         </p>
+        <div class="pillar-links">
+          <span class="pillar-links-label">Related Paper:</span>
+          <a href="https://link.springer.com/chapter/10.1007/978-3-032-37676-3_38" target="_blank" rel="noopener noreferrer">Going Beyond Explainability: Learning Justifiable Vision Transformers Guided by Flow Matching (ECML-PKDD 2026)</a>
+        </div>
       </div>
 
       <div class="research-pillar">
