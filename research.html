@@ -89,7 +89,7 @@
         </figure>
         <p>
           To overcome the bottleneck of manual annotations while preserving human ground truth, we introduce a <strong>Flow Matching (FM)</strong> pipeline that learns to generate 
-          masks from a strictly limited annotation budget. Because natural images and binary masks form paired, non-Gaussian distributions, we coupled FM with a <strong>dual auto-encoder</strong> 
+          masks from a strictly limited annotation budget. Because natural images and binary masks form paired, non-Gaussian distributions, we couple FM with a <strong>dual auto-encoder</strong> 
           trained via an <strong>inference-in-the-loop</strong> strategy. The generated masks effectively supplement manual annotations, maintaining high justifiability even when human labels are scarce.
         </p>
         <div class="pillar-links">
@@ -104,8 +104,8 @@
           <h3>Theoretical Analysis and Intra-Image Rare-Patch Statistics</h3>
         </div>
         <p>
-          We formally analyzed why ViTs succumb to co-occurring backgrounds, proving that spatially dominant, coherent contexts overwhelm smaller, non-coherent object regions 
-          during cross-entropy minimization. Building on this insight, we developed <strong>intra-image patch-rarity heuristics</strong>—combining median-patch deviation and 
+          We formally analyze why ViTs succumb to co-occurring backgrounds, proving that spatially dominant, coherent contexts overwhelm smaller, non-coherent object regions 
+          during cross-entropy minimization. Building on this insight, we develop <strong>intra-image patch-rarity heuristics</strong>, combining median-patch deviation and 
           pairwise patch-distance aggregation, alongside color-entropy stratification to reserve manual effort for visually intricate scenes. This enables near or fully annotation-free 
           justifiability on par with explicitly guided models.
         </p>
