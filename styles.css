@@ -377,6 +377,62 @@ h3::after {
   gap: 14px;
 }
 
+/* Compact Page Banner for Subpages (e.g., research.html) */
+.page-banner {
+  background-color: var(--heading-color);
+  color: #f4f5f7;
+  border-bottom: 4px solid var(--accent-gold);
+  padding: 40px 0;
+}
+
+.banner-subtitle {
+  font-size: var(--body-size);
+  color: #d7dee8;
+  margin-top: 6px;
+}
+
+/* Research Pillars / Progression */
+.research-pillar {
+  padding: 22px 0;
+  border-bottom: 1px solid #eef0f4;
+}
+
+.research-pillar:first-of-type {
+  padding-top: 4px;
+}
+
+.research-pillar:last-of-type {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.pillar-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+
+.pillar-tag {
+  font-weight: 600;
+  color: var(--heading-color);
+  background-color: #eef2f7;
+  border: 1px solid #d5dce6;
+  padding: 2px 12px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.research-pillar h3 {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+.research-pillar h3::after {
+  display: none;
+}
+
 /* Responsive Design (Keeps Side Margins on Mobile) */
 @media (max-width: 768px) {
   .container {
