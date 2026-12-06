@@ -457,6 +457,14 @@ h3::after {
   text-align: left;
 }
 
+/* Justify all main body text */
+.main-content p,
+.main-content li,
+.research-figure figcaption {
+  text-align: justify;
+  hyphens: auto;
+}
+
 /* Responsive Design (Keeps Side Margins on Mobile) */
 @media (max-width: 768px) {
   .container {
