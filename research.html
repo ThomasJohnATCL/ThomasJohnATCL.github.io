@@ -47,7 +47,7 @@
       <p>
         My research introduces <strong>justifiability</strong>: actively incorporating human perspective into the feature-extraction mechanism of ViTs 
         so that predictions are grounded in semantically relevant features. While our initial framework achieves this using explicit human annotations on a 
-        subset of training images, the primary objective of our subsequent works is to <strong>progressively minimize—and ultimately eliminate—this reliance on manual 
+        subset of training images, the primary objective of our subsequent works is to <strong>progressively minimize and ultimately eliminate this reliance on manual 
         annotations</strong> while keeping the core ViT architecture unaltered and requiring no guidance at inference time.
       </p>
       <figure class="research-figure">
@@ -101,28 +101,15 @@
       <div class="research-pillar">
         <div class="pillar-header">
           <span class="pillar-tag">Phase 3</span>
-          <h3>Theoretical Analysis &amp; Intra-Image Rare-Patch Heuristics</h3>
+          <h3>Theoretical Analysis and Intra-Image Rare-Patch Statistics</h3>
         </div>
         <p>
-          We formally analyzed why ViTs succumb to co-occurring backgrounds, proving that spatially dominant, coherent contexts overwhelm smaller, non-coherent object regions during cross-entropy minimization. Building on this insight, we developed <strong>intra-image patch-rarity heuristics</strong>—combining median-patch deviation and pairwise patch-distance aggregation—alongside color-entropy stratification to reserve manual effort for visually intricate scenes. This enables near- or fully annotation-free justifiability on par with explicitly guided models.
+          We formally analyzed why ViTs succumb to co-occurring backgrounds, proving that spatially dominant, coherent contexts overwhelm smaller, non-coherent object regions 
+          during cross-entropy minimization. Building on this insight, we developed <strong>intra-image patch-rarity heuristics</strong>—combining median-patch deviation and 
+          pairwise patch-distance aggregation, alongside color-entropy stratification to reserve manual effort for visually intricate scenes. This enables near or fully annotation-free 
+          justifiability on par with explicitly guided models.
         </p>
       </div>
-    </section>
-
-    <!-- Evaluation & Validation -->
-    <section class="section-card">
-      <h2>Evaluation &amp; Impact</h2>
-      <ul class="academic-list">
-        <li>
-          <strong>Degree of Justifiability (DoJ):</strong> We introduced a gradient-based metric that quantifies the normalized overlap between a model's class-discriminative activations and ground-truth justifiable regions.
-        </li>
-        <li>
-          <strong>Cross-Domain Benchmarks:</strong> Our methods are validated across OOD-biased benchmarks (<em>Aeroplane-Cow</em>, <em>Waterbirds</em>), fine-grained classification (<em>Oxford-IIIT Pets</em>), and high-stakes medical imaging (<em>Brain MRI</em>).
-        </li>
-        <li>
-          <strong>Human-Centric Validation:</strong> Blind human evaluation studies (20 participants, substantial inter-rater agreement via Cohen's &kappa;) confirm that justifiable ViTs produce significantly clearer, less ambiguous, and more human-aligned reasoning than standard ViTs.
-        </li>
-      </ul>
     </section>
 
   </main>
@@ -130,7 +117,7 @@
   <!-- Formal Footer -->
   <footer class="site-footer">
     <div class="container">
-      <p>&copy; 2026 Thomas John &middot; Department of Data Science, IIT Palakkad</p>
+      <p></p>
     </div>
   </footer>
 
